@@ -20,11 +20,17 @@ Static landing page for **Sameer Steels (SS)**, an MS wire manufacturing busines
 - Contact section
 - WhatsApp button
 
-## Contact Placeholders
+## Contact Details
 
-- Phone: +91 99999 99999
-- Email: info@sameersteels.com
-- Address: Add factory address here
+- Phone / WhatsApp: +91 9896234331
+- Email: sameersteels17@gmail.com
+- Address: Plot No 9, Shayam Ispat, Industrial Area, Hisar, Haryana 125001
+
+## SEO
+
+- `robots.txt` and `sitemap.xml` live at the repo root. Update `<lastmod>` in the sitemap and add any new page URLs whenever pages change.
+- Business details are also in the LocalBusiness JSON-LD block in `index.html`. Keep the name, address and phone identical there, on the page, and on the Google Business Profile.
+- Images are served as WebP. `assets/banner.jpg` is kept as JPEG for social share previews (`og:image`).
 
 ## GitHub Pages
 

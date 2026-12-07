@@ -133,7 +133,7 @@ a {
   padding-left: 0.85rem;
 }
 
-.brand h1 {
+.brand .brand-name {
   margin: 0;
   font-family: var(--font-logo);
   font-size: 1.45rem;
@@ -143,7 +143,7 @@ a {
   line-height: 1.1;
 }
 
-.brand h1 span {
+.brand .brand-name span {
   color: var(--brand);
 }
 
@@ -256,7 +256,7 @@ a {
   max-width: 100%;
 }
 
-.hero-content h2 {
+.hero-content h1 {
   margin: 0;
   font-family: var(--font-heading);
   font-size: clamp(2.4rem, 5vw, 4.2rem);
@@ -265,7 +265,7 @@ a {
   letter-spacing: -0.01em;
 }
 
-.hero-content h2 span {
+.hero-content h1 span {
   display: block;
 }
 
@@ -275,6 +275,15 @@ a {
 
 .hero-green {
   color: var(--brand);
+}
+
+.hero-content h1 .hero-tagline {
+  margin-top: 1rem;
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--charcoal);
 }
 
 .hero-desc {
@@ -447,14 +456,16 @@ a {
   text-align: center;
 }
 
-h3 {
+h3,
+.section-title {
   margin: 0 0 1.5rem;
   font-size: clamp(1.7rem, 2.8vw, 2.2rem);
   font-weight: 700;
   color: var(--charcoal);
 }
 
-h3.center {
+h3.center,
+.section-title.center {
   margin-bottom: 2.5rem;
 }
 
@@ -554,7 +565,7 @@ h3.center {
   place-items: center;
 }
 
-.product-card h4 {
+.product-card h3 {
   margin: 0 0 0.35rem;
   font-family: var(--font-heading);
   font-size: 1.05rem;
