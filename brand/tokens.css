@@ -1,0 +1,96 @@
+/* Sameer Steels design tokens
+ * Single source of truth for colour, type, spacing, radius and elevation.
+ * The live site (styles/style.css) uses the core subset: --brand = green-500,
+ * --brand-dark = green-700, --charcoal = steel-800, --muted = steel-600,
+ * --border = steel-200.
+ */
+:root {
+  /* ---- Wire Green: primary brand colour (growth, reliability, the logo) ---- */
+  --ss-green-50: #f2f8ec;
+  --ss-green-100: #e1efd3;
+  --ss-green-200: #c3dfa6;
+  --ss-green-300: #9fcb72;
+  --ss-green-500: #6aa036; /* Brand green: logo, large fills, icons, accents */
+  --ss-green-600: #5a8c2e;
+  --ss-green-700: #4f7d29; /* Text links and small text on white (4.9:1) */
+  --ss-green-800: #3d6120;
+  --ss-green-900: #2b4517;
+
+  /* ---- Steel: neutral scale (mild steel, drawn wire, factory floor) ---- */
+  --ss-steel-50: #f8fafb;
+  --ss-steel-100: #f1f3f5;
+  --ss-steel-200: #e5e7eb; /* Borders, dividers */
+  --ss-steel-300: #cdd2d9;
+  --ss-steel-400: #9ca3af; /* Decorative only, fails text contrast */
+  --ss-steel-500: #6b7280; /* Captions (4.8:1) */
+  --ss-steel-600: #4b5563; /* Body secondary text (7.6:1) */
+  --ss-steel-700: #374151;
+  --ss-steel-800: #1f2937; /* Charcoal: headings, body text (14.7:1) */
+  --ss-steel-900: #111827; /* Dark sections, footer */
+
+  /* ---- Copper: accent for CCMS / copper coated products only ---- */
+  --ss-copper-100: #f6e7db;
+  --ss-copper-500: #b8733d; /* Large accents, product tags (3.8:1) */
+  --ss-copper-700: #8a5229; /* Copper text on white (6.3:1) */
+
+  /* ---- Functional ---- */
+  --ss-success: #4f7d29;
+  --ss-warning: #b45309;
+  --ss-danger: #b91c1c;
+  --ss-whatsapp: #25d366;
+
+  /* ---- Semantic aliases ---- */
+  --ss-color-brand: var(--ss-green-500);
+  --ss-color-brand-strong: var(--ss-green-700);
+  --ss-color-text: var(--ss-steel-800);
+  --ss-color-text-muted: var(--ss-steel-600);
+  --ss-color-border: var(--ss-steel-200);
+  --ss-color-surface: #ffffff;
+  --ss-color-surface-alt: var(--ss-steel-50);
+  --ss-color-surface-dark: var(--ss-steel-900);
+
+  /* ---- Typography ---- */
+  --ss-font-logo: "Montserrat", "Segoe UI", Arial, sans-serif; /* 800, wordmark only */
+  --ss-font-heading: "Poppins", "Segoe UI", Arial, sans-serif; /* 600 / 700 */
+  --ss-font-body: "Inter", "Segoe UI", Arial, sans-serif; /* 400 / 500 */
+
+  --ss-text-display: clamp(2.4rem, 5vw, 4.2rem); /* Hero H1 */
+  --ss-text-h2: clamp(1.7rem, 2.8vw, 2.2rem);
+  --ss-text-h3: 1.25rem;
+  --ss-text-h4: 1.05rem;
+  --ss-text-body: 1rem;
+  --ss-text-small: 0.88rem;
+  --ss-text-kicker: 0.85rem; /* Uppercase, letter-spacing 0.08em */
+
+  --ss-leading-tight: 1.1;
+  --ss-leading-body: 1.55;
+  --ss-tracking-kicker: 0.08em;
+  --ss-tracking-logo: 0.04em;
+
+  /* ---- Spacing (4 px base) ---- */
+  --ss-space-1: 4px;
+  --ss-space-2: 8px;
+  --ss-space-3: 12px;
+  --ss-space-4: 16px;
+  --ss-space-5: 24px;
+  --ss-space-6: 32px;
+  --ss-space-7: 48px;
+  --ss-space-8: 64px;
+  --ss-space-9: 96px;
+
+  /* ---- Radius ---- */
+  --ss-radius-sm: 6px;
+  --ss-radius-md: 10px; /* Images, inputs */
+  --ss-radius-lg: 14px; /* Cards */
+  --ss-radius-pill: 999px; /* Buttons */
+
+  /* ---- Elevation ---- */
+  --ss-shadow-1: 0 1px 2px rgba(17, 24, 39, 0.04);
+  --ss-shadow-2: 0 4px 12px rgba(17, 24, 39, 0.1);
+  --ss-shadow-3: 0 12px 32px rgba(17, 24, 39, 0.14);
+
+  /* ---- Layout ---- */
+  --ss-container: 1180px;
+  --ss-breakpoint-md: 820px;
+  --ss-breakpoint-lg: 1080px;
+}

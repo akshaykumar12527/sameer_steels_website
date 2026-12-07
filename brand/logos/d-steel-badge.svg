@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 72" role="img" aria-label="Sameer Steels mark: hexagon steel badge">
+  <path d="M32 2 L60 18 V54 L32 70 L4 54 V18 Z" fill="#1F2937"/>
+  <path d="M32 9 L54 21.5 V50.5 L32 63 L10 50.5 V21.5 Z" fill="none" stroke="#6AA036" stroke-width="2.5"/>
+  <g transform="translate(8.9 21.3) scale(0.42)">
+    <path d="M14 26C14 16 22 8 32 8H58V22H32C30 22 28 24 28 26C28 28 30 30 32 30H44C54 30 62 38 62 48C62 58 54 66 44 66H18V52H44C46 52 48 50 48 48C48 46 46 44 44 44H32C22 44 14 36 14 26Z" fill="#FFFFFF"/>
+    <path d="M48 22C48 12 56 4 66 4H92V18H66C64 18 62 20 62 22C62 24 64 26 66 26H78C88 26 96 34 96 44C96 54 88 62 78 62H52V48H78C80 48 82 46 82 44C82 42 80 40 78 40H66C56 40 48 32 48 22Z" fill="#6AA036"/>
+  </g>
+</svg>
